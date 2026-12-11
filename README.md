@@ -21,6 +21,8 @@ Employee privacy is the default setting.
 
 </div>
 
+> **About this repository:** This is an MVP of Itus AI's core product that co-founder Josh Beron built with AI coding agents in December 2025. The production platform the company ran on was built by co-founder and CTO Ari Bailey and is not included here. For the company's full story, see [itus-ai-documentation](https://github.com/jberon/itus-ai-documentation).
+
 ---
 
 ## Why Itus AI?
@@ -292,7 +294,7 @@ Please describe the problem you are solving and include screenshots for UI chang
 
 ## License
 
-Released under the [MIT License](https://opensource.org/licenses/MIT).
+Released under the [MIT License](LICENSE).
 
 <div align="center">
 <sub>Built with care for teams that want insight and trust at the same time.</sub>
