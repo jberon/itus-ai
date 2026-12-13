@@ -15,13 +15,13 @@ Employee privacy is the default setting.
 [![OpenAI](https://img.shields.io/badge/OpenAI-GPT--4o-412991?logo=openai&logoColor=white)](https://platform.openai.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](#license)
 
-[Features](#features) · [How it works](#how-it-works) · [Quick start](#quick-start) · [Architecture](#architecture) · [API](#api-reference) · [Privacy](#privacy-model)
+[Features](#features) · [How it works](#how-it-works) · [Quick start](#quick-start) · [Architecture](#architecture) · [API](#api-reference) · [Privacy](#privacy-model) · [How this was built](#how-this-was-built)
 
 <img src="docs/screenshot-landing.jpg" alt="Itus AI landing page" width="900" />
 
 </div>
 
-> **About this repository:** This is an MVP of Itus AI's core product that co-founder Josh Beron built with AI coding agents in December 2025. The production platform the company ran on was built by co-founder and CTO Ari Bailey and is not included here. For the company's full story, see [itus-ai-documentation](https://github.com/jberon/itus-ai-documentation).
+> **About this repository:** This is an MVP of Itus AI's core product that co-founder Josh Beron built with AI coding agents in December 2025. The production platform the company ran on was built by co-founder and CTO Ari Bailey and is not included here. For the company's full story, see [itus-ai-documentation](https://github.com/jberon/itus-ai-documentation). The brief behind this build is under [How this was built](#how-this-was-built).
 
 ---
 
@@ -267,6 +267,16 @@ Privacy is enforced on the server, not just hidden in the UI.
 - **Retention defaults to 90 days** and is configurable per organization.
 - **Tenant isolation:** every query is scoped to the caller's organization.
 - **Auditability:** reads of organization data and all configuration changes are written to `audit_logs`.
+
+---
+
+## How this was built
+
+I co-founded Itus AI, and I'm not a software engineer. I built this MVP in December 2025 by writing a product brief and directing an AI coding agent on Replit. A later pass with Claude added the license and tidied the repository.
+
+- **The brief.** [`docs/original-brief.md`](docs/original-brief.md) is the brief, word for word, in about 600 words. It leaves the stack to the agent and spends its words on behavior, permissions and trust: four roles, a privacy mode that keeps raw messages away from leaders, message retention, and an audit log.
+- **The build.** The agent chose the stack and kept its own working notes in [`replit.md`](replit.md) and [`design_guidelines.md`](design_guidelines.md).
+- **The checks.** This is an MVP, and it has no automated tests yet. The privacy rules from the brief are enforced on the server, as described under [Privacy model](#privacy-model).
 
 ---
 
