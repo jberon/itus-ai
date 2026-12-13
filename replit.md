@@ -45,7 +45,7 @@ client/src/          # React frontend
   hooks/             # Custom React hooks
   lib/               # Utilities and API client
 server/              # Express backend
-  replit_integrations/  # Auth, chat, batch, image modules
+  replit_integrations/  # Auth, batch, image modules
 shared/              # Shared types and schema
   schema.ts          # Drizzle database schema
   models/            # Type definitions
@@ -55,7 +55,7 @@ shared/              # Shared types and schema
 
 1. **Shared Schema Pattern**: Database schema in `shared/` directory allows type sharing between frontend and backend, ensuring type safety across the stack.
 
-2. **Modular Server Integrations**: Authentication, chat, and image generation are organized into separate modules under `server/replit_integrations/` for maintainability.
+2. **Modular Server Integrations**: Authentication, batch processing, and image generation are organized into separate modules under `server/replit_integrations/` for maintainability. Chat routes live in `server/routes.ts`, where they run behind sign-in and organization checks.
 
 3. **Privacy-First Design**: Privacy mode toggle affects what data admins/team leads can see—when enabled, only aggregated insights are shown, never raw message content.
 

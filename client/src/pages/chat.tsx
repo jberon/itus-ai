@@ -42,7 +42,10 @@ export default function Chat() {
   });
 
   const createConversationMutation = useMutation({
-    mutationFn: () => apiRequest("POST", "/api/conversations", { title: "New Chat" }),
+    mutationFn: async (): Promise<Conversation> => {
+      const res = await apiRequest("POST", "/api/conversations", { title: "New Chat" });
+      return res.json();
+    },
     onSuccess: (data) => {
       queryClient.invalidateQueries({ queryKey: ["/api/conversations"] });
       setSelectedConversationId(data.id);

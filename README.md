@@ -185,7 +185,7 @@ client/src/
 server/
   routes.ts            REST API, role checks, privacy enforcement
   storage.ts           Data-access layer
-  replit_integrations/ Auth, chat, and image modules
+  replit_integrations/ Auth, plus batch and image helpers
 shared/
   schema.ts            Drizzle schema and Zod types shared by client and server
 ```
